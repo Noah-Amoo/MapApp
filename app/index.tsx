@@ -30,11 +30,11 @@ export default function App()  {
         const ARUCambridge = {
             latitude: 52.2025,        // ARU Cambridge latitude
             longitude: 0.1238,        // ARU Cambridge longitude
-            latitudeDelta: 0.01,      // Zoom level for campus
-            longitudeDelta: 0.01,
+            // latitudeDelta: 2,      // Zoom level for campus
+            // longitudeDelta: 2,
         }
 
-        mapRef.current?.animateToRegion(ARUCambridge)
+        mapRef.current?.animateCamera({ center: ARUCambridge, zoom: 16 }, { duration: 2000 })
     }
 
 
